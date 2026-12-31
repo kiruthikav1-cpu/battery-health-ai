@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+
+<title>Analytics</title>
+
+<link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+<script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+
+</head>
+
+
+<body>
+
+
+<nav>
+
+<h2>📊 Battery Analytics</h2>
+
+<a href="/">Home</a>
+
+</nav>
+
+
+
+<div class="chart-box">
+
+<h2>Voltage Trend</h2>
+
+<canvas id="voltageChart"></canvas>
+
+
+</div>
+
+
+
+<div class="chart-box">
+
+<h2>Temperature Monitoring</h2>
+
+<canvas id="tempChart"></canvas>
+
+
+</div>
+
+
+
+
+<script>
+
+new Chart(
+document.getElementById('voltageChart'),
+{
+type:'line',
+
+data:
+{
+labels:["1","2","3","4","5"],
+
+datasets:[{
+
+label:"Voltage",
+
+data:[4.2,4.0,3.9,3.8,3.7]
+
+}]
+
+}
+
+}
+
+);
+
+
+
+new Chart(
+document.getElementById('tempChart'),
+{
+type:'bar',
+
+data:
+{
+labels:["1","2","3","4","5"],
+
+datasets:[{
+
+label:"Temperature",
+
+data:[30,31,32,34,33]
+
+}]
+
+}
+
+}
+
+);
+
+
+</script>
+
+
+
+<script src="{{ url_for('static', filename='script.js') }}"></script>
+
+</body>
+
+</html>

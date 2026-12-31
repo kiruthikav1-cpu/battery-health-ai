@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Upload Dataset</title>
+
+
+<link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+<link rel="stylesheet"
+href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.6.0/css/all.min.css">
+
+</head>
+
+<body>
+
+<nav class="navbar">
+
+<div class="logo">
+
+<i class="fa-solid fa-solar-panel"></i>
+
+SolarGuard AI
+
+</div>
+
+<ul>
+
+<li><a href="/">Home</a></li>
+
+<li><a href="/upload">Upload</a></li>
+
+</ul>
+
+</nav>
+
+<section class="upload-section">
+
+<h1>Upload Battery Dataset</h1>
+
+<p>
+
+Choose a battery CSV file for AI-powered health prediction.
+
+</p>
+
+<form action="/upload" method="POST" enctype="multipart/form-data">
+
+<div class="upload-box">
+
+<i class="fa-solid fa-cloud-arrow-up"></i>
+
+<h2>Select CSV File</h2>
+
+<input
+type="file"
+name="battery_file"
+accept=".csv"
+required>
+
+</div>
+
+<button class="hero-btn">
+
+<i class="fa-solid fa-brain"></i>
+
+Analyze Battery
+
+</button>
+
+</form>
+
+</section>
+
+<script src="{{ url_for('static', filename='script.js') }}"></script>
+</body>
+</html>

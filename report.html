@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+
+<title>Battery Report</title>
+
+<link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+
+</head>
+
+
+<body>
+
+
+<nav>
+
+<h2>📄 Battery Report</h2>
+
+<a href="/">Home</a>
+
+</nav>
+
+
+
+<div class="report">
+
+
+<h1>Battery Analysis Report</h1>
+
+
+<h2>
+Overall Condition:
+<span class="healthy">
+GOOD
+</span>
+</h2>
+
+
+
+<h3>AI Recommendation</h3>
+
+
+<ul>
+
+<li>✓ Battery operating normally</li>
+
+<li>✓ Continue regular monitoring</li>
+
+<li>✓ Schedule maintenance periodically</li>
+
+</ul>
+
+
+
+<button onclick="window.print()">
+Download Report
+</button>
+
+
+</div>
+
+
+
+<script src="{{ url_for('static', filename='script.js') }}"></script>
+
+
+</body>
+
+</html>
